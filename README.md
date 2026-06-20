@@ -187,7 +187,4 @@ academic, portfolio, and analytical practice purposes.
 
 ## 👤 Author
 
-**Vishesh Chaturvedi**  
-B.Tech CSE — Maharishi Dayanand University  
-B.Sc Data Science — IIT Madras  
-[linkedin.com/in/vishesh-chaturvedi1603-2718b12a3](https://www.linkedin.com/in/vishesh-chaturvedi1603-2718b12a3)
+**Madhav Chaturvedi**  
